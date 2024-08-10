@@ -2,7 +2,7 @@
 
 == I want to add a new ReaLearn tutorial
 
-Terrific :+1: link:https://github.com/helgoboss/helgobox/discussions/1078[ReaLearn desperately needs more tutorials]!
+Terrific :+1: ReaLearn really needs more tutorials!
 
 . Check in the "Pages" sidebar what's the number of the latest tutorial (e.g. "ReaLearn Tutorial 2")
 . Press the "New page" button on the top right

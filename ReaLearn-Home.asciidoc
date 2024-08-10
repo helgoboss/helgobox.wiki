@@ -6,14 +6,14 @@ ReaLearn is a versatile controller integration tool for REAPER.
 * link:ReaLearn-Introduction[Introduction]
 * link:ReaLearn-Basics[Basics]
 
-== Tutorials
-
-* link:ReaLearn-Tutorial-1[Using conditional activation to implement banks/pages]
-* link:ReaLearn-Tutorial-2[Control whatever plug-in is currently in focus]
-
 == More
 
 * link:ReaLearn-Companion[Companion app]
 * link:ReaLearn-FAQ[FAQ]
 * link:ReaLearn-Controller-Support.asciidoc[Controller support]
 * link:ReaLearn-Presets.asciidoc[Available presets]
+
+== Tutorials
+
+* link:ReaLearn-Tutorial-1[Using conditional activation to implement banks/pages]
+* link:ReaLearn-Tutorial-2[Control whatever plug-in is currently in focus]
