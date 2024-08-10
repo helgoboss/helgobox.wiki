@@ -1,0 +1,4 @@
+The lists of currently available controller and main presets are available here:
+
+- link:https://github.com/helgoboss/helgobox/tree/master/resources/controller-presets[Controller presets]
+- link:https://github.com/helgoboss/helgobox/tree/master/resources/main-presets[Main presets]
