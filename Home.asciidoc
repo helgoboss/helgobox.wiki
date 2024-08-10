@@ -1,3 +1,3 @@
 Welcome to the helgobox wiki!
 
-link:Quick-Start[Quick Start]
+link:Quick-Start[]
