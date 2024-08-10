@@ -1,3 +1,5 @@
+= Using "Auto-load" to control whatever plug-in is currently in focus
+
 This one seems to be a very popular use case: To create a dedicated set of mappings for a specific FX plug-in and load these mappings whenever focusing that plug-in on the screen.
 The easiest way to do this is to use the "Auto-load" feature.
 
