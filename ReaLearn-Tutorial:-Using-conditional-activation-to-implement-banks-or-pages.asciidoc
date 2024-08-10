@@ -2,6 +2,8 @@ Users often ask if it's possible to do control surface bank-style mapping in ord
 Yes, it is!
 It's done using the _conditional activation_ feature with the activation mode "When bank selected".
 
+== Using separate buttons
+
 TIP: ReaLearn >= 2.11.0 provides an alternative and probably more straightforward way to implement banks: The <<realearn-enable-disable-mappings>> target.
 
 I'll show you a minimal example but in great detail.
@@ -123,3 +125,23 @@ The answer is: This mechanism is insanely powerful.
 If you take the time and digest this for a while, you will realize that you can do almost anything with a clever combination of the "Mapping", "Parameter" and "Activation condition" concepts.
 This scenario is just one of many.
 Just see the next tutorial to understand why.
+
+
+== The same but with previous/next buttons
+
+Now let's assume you don't want 2 buttons where each button should activate one particular bank but you want previous/next buttons to switch between the banks.
+Do everything as in tutorial 1 with the exception of step 5.
+
+TIP: ReaLearn >= 2.11.0 provides an alternative and probably more straightforward way to implement cycling through banks with previous/next buttons: By combining multiple mappings with <<realearn-enable-disable-mappings>> target (for defining the banks) with one <<realearn-browse-group-mappings>> targets (for cycling).
+
+[discrete]
+=== Step 5: Map buttons to bank parameter
+
+. As in tutorial 1.
+. As in tutorial 1.
+. Edit the mapping for button B2 ("Next group") and set mode to "Incremental button"
+. Edit the mapping for button B1 ("Previous group"), set mode to "Incremental button" _and_ check the "Reverse" box (because you want to go in the other direction).
+
+The "Previous group" mapping then looks like this:
+
+image:images/tutorial-2-step-5.jpg[Step 5]
