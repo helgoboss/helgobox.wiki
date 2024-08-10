@@ -11,6 +11,4 @@ Which product do you want to learn more about?
 
 == You can participate!
 
-This Wiki is an attempt to improve the quality of the Helgobox documentation by letting the community take part in its creation. Feel free to improve existing pages or create new ones, for example tutorials!
-
-Not familiar yet how to write pages? Try editing our link:Sandbox[Sandbox page]!
+This Wiki is an attempt to improve the quality of the Helgobox documentation by letting the community take part in its creation. Feel free to improve existing pages or create new ones, for example tutorials! Please read the link:Contribute[Contribute] to learn how.
