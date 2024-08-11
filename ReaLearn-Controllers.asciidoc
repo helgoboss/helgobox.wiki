@@ -1,4 +1,3 @@
-= ReaLearn - Controllers
 :toc:
 :toclevels: 5
 :sectnums:
