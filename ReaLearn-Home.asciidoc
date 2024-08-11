@@ -10,8 +10,8 @@ ReaLearn is a versatile controller integration tool for REAPER.
 
 * link:ReaLearn-Companion[Companion app]
 * link:ReaLearn-FAQ[FAQ]
-* link:ReaLearn-Controller-Support.asciidoc[Controller support]
-* link:ReaLearn-Presets.asciidoc[Available presets]
+* link:ReaLearn-Controller-Support[Controller support]
+* link:ReaLearn-Presets[Available presets]
 * link:https://github.com/helgoboss/helgobox/blob/master/doc/realearn-user-guide.adoc[Reference] (in-depth technical reference of ReaLearn, not part of the Wiki, maintained by the developer)
 
 == Tutorials
