@@ -9,6 +9,16 @@ Which product do you want to learn more about?
 * link:ReaLearn-Home[ReaLearn] (the controller integration tool)
 * link:Playtime-Home[Playtime] (the clip launcher and session view)
 
+== Search
+
+In order to search the Wiki, use the convenient Wiki Search on the link:https://www.helgoboss.org/projects/realearn#documentation[ReaLearn website]!
+
+Alternatively, you can use the GitHub search, but it's a bit more involved:
+
+. Click the search field on the very top
+. Enter `repo:helgoboss/helgobox type:wikis` followed by your search text
+. Press Enter
+
 == You can participate!
 
 This Wiki is an attempt to improve the quality of the Helgobox documentation by letting the community take part in its creation. Feel free to improve existing pages or create new ones, for example tutorials! Please read the link:Contribute[Contribute] to learn how.
