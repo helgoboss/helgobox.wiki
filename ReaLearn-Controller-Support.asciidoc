@@ -50,4 +50,4 @@ Using an existing preset might save you a lot of mapping work (and possibly also
 
 == List of tested controllers
 
-The list of tested controllers is now available as link:https://github.com/helgoboss/helgobox/blob/master/doc/controllers.adoc[separate document].
+The list of tested controllers is available on a link:ReaLearn-Controllers[separate page].
