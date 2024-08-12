@@ -16,8 +16,9 @@ In order to search the Wiki, use the convenient Wiki Search on the link:https://
 Alternatively, you can use the GitHub search, but it's a bit more involved:
 
 . Click the search field on the very top
-. Enter `repo:helgoboss/helgobox type:wikis` followed by your search text
+. Enter your search text (right after `repo:helgoboss/helgobox`, which you shouldn't delete!)
 . Press Enter
+. Choose "Wikis" on the left side
 
 == You can participate!
 
