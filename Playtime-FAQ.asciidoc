@@ -1,6 +1,19 @@
-== When should I use the static section and when then dynamic section?
+== How should I use the section controls?
 
+=== For audio clips
+
+* In order to crop the audio recording to the part that you want to play in general, use the static section. Playtime sets this section automatically when recording audio with quantized start and stop timing.
+* If you want to play around with the start point and length, use the dynamic section.
+* Make sure to use only halving and doubling if you don't want to destroy the timing.
+
+=== For MIDI clips
+
+* In order to crop the MIDI recording to the part that you want to play in general, use the MIDI editor. You could also use the static section, but with MIDI that's not necessary.
+* If you want to play around with the start point and length, use the dynamic section.
+* Make sure to use only halving and doubling if you don't want to destroy the timing.
 Imagine you cut some piece out of the paper. The result is the outer section ("Static/fixed section"). Then you cut again something out of outer section. The result is the inner section ("Dynamic section").
+
+=== Further explanation 
 
 The outer/static /fixed section is a section that is not intended to change much. It's mainly used to permanently remove unnecessary material at the beginning or end of the recording. It's primarily important for audio. For MIDI, I personally wouldn't use it because there you have a much better way to permanently change the length and start of the clip: By using the MIDI editor (drag the right edge to the left and you will shorten it, drag it to the right and you will prolong it).
 
