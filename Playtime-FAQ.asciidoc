@@ -11,7 +11,6 @@
 * In order to crop the MIDI recording to the part that you want to play in general, use the MIDI editor. You could also use the static section, but with MIDI that's not necessary.
 * If you want to play around with the start point and length, use the dynamic section.
 * Make sure to use only halving and doubling if you don't want to destroy the timing.
-Imagine you cut some piece out of the paper. The result is the outer section ("Static/fixed section"). Then you cut again something out of outer section. The result is the inner section ("Dynamic section").
 
 === Further explanation 
 
