@@ -20,6 +20,12 @@ Alternatively, you can use the GitHub search, but it's a bit more involved:
 . Press Enter
 . Choose "Wikis" on the left side
 
+== Internals
+
+A part of the Wiki is not about user-facing documentation, but about the internals of Helgobox.
+
+* link:Internals[]
+
 == You can participate!
 
 This Wiki is an attempt to improve the quality of the Helgobox documentation by letting the community take part in its creation. Feel free to improve existing pages or create new ones, for example tutorials! Please read the link:Contribute[Contribute] to learn how.
