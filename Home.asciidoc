@@ -1,6 +1,6 @@
 == Welcome to the Helgobox Wiki!
 
-The idea of this Wiki is to become a knowledge base for everything related to Playtime and ReaLearn: Quick start, basics, tutorials, interesting links ... everything that helps new users to get started and existing users to gain more know-how.
+The idea of this Wiki is a work-in-progress knowledge base for everything related to Playtime and ReaLearn: Quick start, basics, tutorials, interesting links ... everything that helps new users to get started and existing users to gain more know-how.
 
 == Choose product
 
