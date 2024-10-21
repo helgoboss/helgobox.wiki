@@ -39,4 +39,4 @@ Advanced written tutorials:
 * link:ReaLearn-FAQ[FAQ]
 * link:ReaLearn-Controllers[Supported controllers]
 * link:ReaLearn-Presets[Available presets]
-* link:https://github.com/helgoboss/helgobox/blob/master/doc/realearn-user-guide.adoc[Reference] (in-depth technical reference of ReaLearn, not part of the Wiki, maintained by the developer)
+* link:https://docs.helgoboss.org/realearn[Reference] (in-depth technical reference of ReaLearn, not part of the Wiki, maintained by the developer)
