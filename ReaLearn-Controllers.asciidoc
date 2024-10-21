@@ -6,7 +6,13 @@
 
 == Basics
 
-ReaLearn strives to support any general-purpose MIDI/OSC controller out there.
+ReaLearn is designed to be generic and support any controller.
+That's why you won't find a definitive list of supported controllers!
+This page contains a list of tested controllers.
+
+TIP: Keep in mind: Even if your controller is not on the list, you probably can make it work with ReaLearn!
+
+Although ReaLearn strives to support any general-purpose MIDI/OSC controller out there.
 However, there are some things you should know:
 
 . Not every controller works out of the box.
