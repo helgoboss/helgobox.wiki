@@ -28,4 +28,4 @@ A part of the Wiki is not about user-facing documentation, but about the interna
 
 == You can participate!
 
-This Wiki is an attempt to improve the quality of the Helgobox documentation by letting the community take part in its creation. Feel free to improve existing pages or create new ones, for example tutorials! Please read the link:Contribute[Contribute] to learn how.
+This Wiki is an attempt to improve the quality of the Helgobox documentation by letting the community take part in its creation. Feel free to improve existing pages or create new ones, for example tutorials! Please read link:Contribute[Contribute] to learn how.
