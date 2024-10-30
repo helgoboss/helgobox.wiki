@@ -641,3 +641,28 @@ MCU mode also works, but just partially and it doesn't offer complete customizat
 === https://www.rme-audio.de/arc-usb.html[RME ARC USB]
 
 There's an link:https://github.com/helgoboss/helgobox/tree/master/resources/controller-presets/unofficial/rme-arc-usb[unofficial preset].
+
+=== https://www.softube.com/user-manuals/console-1-mk-ii[Softube Console 1 mk2]
+
+There are 3 official ReaLearn controller presets for it (starting with Helgobox 2.16.12):
+
+- Native mode
+- MIDI mode with absolute control
+- MIDI mode with relative control
+
+The controller presets are neutral, so they don't define yet what each button does or what the LEDs/meters show. You can use the main compartment in ReaLearn for that.
+
+Native mode is - hands down - the best mode in terms of flexibility:
+
+- True relative control without glitches
+- Preset simulates encoder acceleration 
+- True momentary buttons
+- LED feedback without glitches
+- Button "Fine Adjust" is available and can be customized
+- There's one caveat: The Softube On-Screen-Display software must be running AND you can't use Softube plug-ins (as they would interfere). I wish Softube would provide a way to put Console 1 into native mode without having to start the On-Screen-Display. Then this mode would be perfect.
+
+The MIDI modes are crippled due to the way Softube implemented MIDI control. Most problematic:
+
+- The buttons only act as toggle buttons, which makes momentary usage or ReaLearn features like "Fire mode" impossible to use.
+- The encoders send absolute messages. They can be turned into relative ones, but it doesn't work perfectly.
+- The button "Fine Adjust" is not customizable.
