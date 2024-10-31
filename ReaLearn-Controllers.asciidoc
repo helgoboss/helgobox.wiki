@@ -656,7 +656,7 @@ Native mode is - hands down - the best mode in terms of flexibility:
 
 - True relative control without glitches
 - Preset simulates encoder acceleration 
-- True momentary buttons
+- True momentary buttons (you can always choose mode "Toggle buttons" in the main mapping to get toggle behavior)
 - LED feedback without glitches
 - Button "Fine Adjust" is available and can be customized
 - There's one caveat: The Softube On-Screen-Display software must be running AND you can't use Softube plug-ins (as they would interfere). I wish Softube would provide a way to put Console 1 into native mode without having to start the On-Screen-Display. Then this mode would be perfect.
