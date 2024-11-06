@@ -660,6 +660,7 @@ Native mode is - hands down - the best mode in terms of flexibility:
 - LED feedback without glitches
 - Button "Fine Adjust" is available and can be customized
 - There's one caveat: The Softube On-Screen-Display software must be running AND you can't use Softube plug-ins (as they would interfere). I wish Softube would provide a way to put Console 1 into native mode without having to start the On-Screen-Display. Then this mode would be perfect.
+- Maybe doesn't work on Windows because there it seems that only one software can access the Console 1 at a time.
 
 The MIDI modes are crippled due to the way Softube implemented MIDI control. Most problematic:
 
