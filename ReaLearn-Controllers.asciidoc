@@ -157,6 +157,15 @@ It doesn't have encoders though, so the full potential of ReaLearn can't be used
 
 * *Akai APC Key 25*
 
+=== Akai APC Key 25 Mk2
+
+This controller works with ReaLearn out of the box, including feedback.
+
+[discrete]
+==== Presets
+
+* *Akai APC Key 25 mk2*
+
 === Akai MPD 218
 
 There's an link:https://github.com/helgoboss/helgobox/tree/master/resources/controller-presets/unofficial/akai-mpd-218[unofficial preset].
