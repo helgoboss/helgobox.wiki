@@ -139,6 +139,10 @@ If you don't use any external hardware synths, you can untick the global options
 
 That should be it!
 
+=== Troubleshooting
+
+==== MIDI feedback doesn't work at all
+
 If it doesn't work and you have ruled out MIDI connection issues, here are some possible causes:
 
 . *Your controller is not capable of feedback via MIDI messages.*
@@ -150,15 +154,18 @@ Reverse engineering proprietary protocols is out of ReaLearn's scope.
 * Recommendation: Maybe you are able to find some bridge driver for your controller that is capable of translating generic MIDI messages to the proprietary protocol.
 Then it could work.
 * Examples: Akai Advance keyboards, Native Instruments Kontrol keyboards
+
 . *Your controller doesn't support feedback via generic MIDI messages but via MIDI SysEx.*
 * In this case, MIDI feedback is probably still achievable because since version 2.6.0 ReaLearn also supports feedback via MIDI system-exclusive messages.
 However, it's not going to be straightforward.
 Unless you find an existing controller preset for your controller, you'll have to read the MIDI specification of your controller (hopefully there is one) … or you need to experiment a lot.
 * Examples: Arturia MiniLab mkII (but we have a controller preset for this one!)
+
 . *Your controller has multiple modes and currently is in the wrong one.*
 * Some controllers, especially DAW controllers, are able to work with several protocols.
 * Recommendation: Consult your controller's manual and take the necessary steps to put it into something like a "generic MIDI" mode.
 * Example: Presonus Faderport
+
 . *Your controller expects feedback via messages that are different from the control MIDI messages.*
 * Usually, controllers with feedback support are kind of symmetric.
 Here's an example what I mean by that: Let's assume your motorized fader _emits_ CC 18 MIDI messages when you move it.
@@ -172,6 +179,13 @@ Then, split your mapping into two, making the first one a control-only and the s
 Adjust the source of the feedback-only mapping accordingly.
 In the next section you'll learn how to do that.
 * Example: Presonus Faderport
+
+==== MIDI feedback is unreliable
+
+* Are there multiple feedback-enabled mappings active that share the same source? Make sure that this is not the case!
+* Button LEDs on some controllers need link:https://docs.helgoboss.org/realearn/user-interface/mapping-panel/top-section.html#feedback-mode[feedback mode] "Send feedback after control" to work correctly.
+* One user link:https://forum.cockos.com/showpost.php?p=2825906&postcount=4653[identified plug-ins on his monitoring FX chain as the issue] 
+
 
 TIP: Have a look into the section <<tested-controllers,Tested controllers>>.
 Maybe your controller is listed there along with some tips.
