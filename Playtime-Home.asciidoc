@@ -1,14 +1,20 @@
 Playtime is a clip launcher and session view for REAPER.
 
-== Foundation
+== The role of this Wiki
 
-TODO
+The primary documentation for Playtime can be found in the link:https://docs.helgoboss.org/playtime[Playtime Reference].
 
-== More
+This Wiki serves as a complementary resource, intended to host:
 
-* link:Playtime-Controllers[Supported controllers]
-* link:Playtime-FAQ[FAQ]
+* User-contributed documentation
+* Links to valuable Playtime-related content, such as tutorials and guides
 
 == Tutorials
 
-TODO
+In addition to the link:https://docs.helgoboss.org/playtime/usage.html[Basic usage] section in the Reference, the official video tutorials are a good way to get familiar with Playtime. 
+
+. link:https://www.youtube.com/watch?v=tkyNCGOVumw&list=PL0bFMT0iEtAgjbtAN-lp6d_-vLA_YUP8O&index=1[Part 1: Grid Controllers]
+. link:https://www.youtube.com/watch?v=kRvu6IG_0rk&list=PL0bFMT0iEtAgjbtAN-lp6d_-vLA_YUP8O&index=2[Part 2: Tempo detection recordings]
+. link:https://www.youtube.com/watch?v=sMckj_gsqh0&list=PL0bFMT0iEtAgjbtAN-lp6d_-vLA_YUP8O&index=3[Part 3: Count-in recordings]
+
+The complete YouTube playlist is available link:https://www.youtube.com/playlist?list=PL0bFMT0iEtAgjbtAN-lp6d_-vLA_YUP8O[here].
