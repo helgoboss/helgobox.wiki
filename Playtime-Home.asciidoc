@@ -1,6 +1,6 @@
 Playtime is a clip launcher and session view for REAPER.
 
-== The role of this Wiki
+== Purpose of the Playtime Wiki
 
 The primary documentation for Playtime can be found in the link:https://docs.helgoboss.org/playtime[Playtime Reference].
 
