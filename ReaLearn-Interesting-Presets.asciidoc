@@ -54,8 +54,9 @@ return {
 }
 ----
 
-=== QWERTY
+=== QWERTY to names
 
+This preset exposes each key on your QWERTY keyboard as a named virtual control element (for example "key/p").
 
 [source,lua]
 ----
