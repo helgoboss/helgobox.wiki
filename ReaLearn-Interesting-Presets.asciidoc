@@ -31,7 +31,7 @@ local note_names = {
 
 for i = 0, 127 do
     local note = {
-        name = note_names[i % 12 + 1] .. math.floor(i / 12),
+        name = note_names[i % 12 + 1] .. math.floor(i / 12) - 1,
         feedback_enabled = false,
         source = {
             kind = "MidiNoteVelocity",
