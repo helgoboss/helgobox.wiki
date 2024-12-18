@@ -1,3 +1,11 @@
-* link:Home[Helgobox]
-** link:ReaLearn-Home[Realearn]
-** link:Playtime-Home[Playtime]
+link:Home[Helgobox]::
+* link:https://docs.helgoboss.org/helgobox[Reference]
+
+link:ReaLearn-Home[Realearn]::
+* link:ReaLearn-Tutorials[Tutorials]
+* link:ReaLearn-Controllers[Supported controllers]
+* link:https://docs.helgoboss.org/realearn[Reference]
+
+link:Playtime-Home[Playtime]::
+** link:Playtime-Tutorials[Tutorials]
+** link:https://docs.helgoboss.org/playtime[Reference]

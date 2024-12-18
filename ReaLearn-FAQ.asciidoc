@@ -6,7 +6,7 @@ A question that comes up pretty often is how many is right and where to put them
 There's no definitive answer to that, it all depends on what you want.
 Here are some basic rules of thumb:
 
-. You need at least one ReaLearn instance per controller.
+. It's common to use at least one ReaLearn instance per controller. However, with ReaLearn's new Unit feature, this is not a requirement anymore: You can handle multiple controllers with just one instance. In this instance, you have one unit per controller.
 . For mappings that shall be available in any existing or new project automatically, create a ReaLearn instance on the monitoring FX chain
 ** If you want to use multiple controllers, simply add multiple instances to the monitoring FX chain.
 . For in-project mappings which control arbitrary parameters on arbitrary tracks, you are totally free to choose where to put ReaLearn, there shouldn't be any differences in behavior.

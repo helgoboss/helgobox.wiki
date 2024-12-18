@@ -1,42 +1,17 @@
 ReaLearn is a versatile controller integration tool for REAPER.
 
-== Basics
+== Purpose of the ReaLearn Wiki
 
-The official video tutorials are the best way to get familiar with ReaLearn. The following ones cover the absolute basics and are a must-watch for ReaLearn beginners (the complete YouTube playlist is available link:https://www.youtube.com/playlist?list=PL0bFMT0iEtAgKY2BUSyjEO1I4s20lZa5G[here]):
+The primary documentation for ReaLearn can be found in the link:https://docs.helgoboss.org/realearn[ReaLearn Reference].
 
-. link:https://www.youtube.com/watch?v=4ySGt9Ejc-M&list=PL0bFMT0iEtAgKY2BUSyjEO1I4s20lZa5G&index=1[Part 1: Opening]
-. link:https://www.youtube.com/watch?v=uKVwj2S_WGA&list=PL0bFMT0iEtAgKY2BUSyjEO1I4s20lZa5G&index=2[Part 2: Installation]
-. link:https://www.youtube.com/watch?v=E6kqjnUZmUU&list=PL0bFMT0iEtAgKY2BUSyjEO1I4s20lZa5G&index=3[Part 3: Basics 1]
-. link:https://www.youtube.com/watch?v=P1CEDioYL4A&list=PL0bFMT0iEtAgKY2BUSyjEO1I4s20lZa5G&index=4[Part 4: Basics 2]
-. link:https://www.youtube.com/watch?v=EqP3sKdVfj4&list=PL0bFMT0iEtAgKY2BUSyjEO1I4s20lZa5G&index=5[Part 5: Basics 3]
-. link:https://www.youtube.com/watch?v=aKJkUxjrHoY&list=PL0bFMT0iEtAgKY2BUSyjEO1I4s20lZa5G&index=6[Part 6: Mapping Panel]
-. link:https://www.youtube.com/watch?v=PD_yAcuLR70&list=PL0bFMT0iEtAgKY2BUSyjEO1I4s20lZa5G&index=7[Part 7: Units, Factory Presets and App]
+This Wiki serves as a complementary resource, intended to host:
 
-If you can't watch the videos now, you can read the following pages. They don't cover everything in the videos but it's better than nothing:
+* User-contributed documentation
+* Links to valuable ReaLearn-related content, such as tutorials and guides
 
-* link:ReaLearn-Quick-Start[Quick start]
-* link:ReaLearn-Introduction[Introduction]
-* link:ReaLearn-Basics[Basics]
+== Navigation
 
-== Advanced tutorials
-
-Advanced video tutorials:
-
-. link:https://www.youtube.com/watch?v=B_aPRv0mZk4&list=PL0bFMT0iEtAgKY2BUSyjEO1I4s20lZa5G&index=8[Part 8: Controlling an EQ with a DAW controller]
-. link:https://www.youtube.com/watch?v=kebF_NKAweA&list=PL0bFMT0iEtAgKY2BUSyjEO1I4s20lZa5G&index=9[Part 9: Creating a Reusable Main Preset for FX Control]
-. link:https://www.youtube.com/watch?v=HtmWO7QNpgE&list=PL0bFMT0iEtAgKY2BUSyjEO1I4s20lZa5G&index=10[Part 10: Switching Main Presets Based on Focused FX]
-. link:https://www.youtube.com/watch?v=WJiwmlJSsi8&list=PL0bFMT0iEtAgKY2BUSyjEO1I4s20lZa5G&index=11[Part 11: Global MIDI Transformation]
-
-Advanced written tutorials:
-
-. link:ReaLearn-Tutorial-1[Using conditional activation to implement banks/pages]
-. link:ReaLearn-Tutorial-2[Control whatever plug-in is currently in focus]
-. link:ReaLearn-Tutorial-3[Push to reset]
-
-== More
-
-* link:ReaLearn-Companion[Companion app]
-* link:ReaLearn-FAQ[FAQ]
+* link:ReaLearn-Tutorials[Tutorials]
 * link:ReaLearn-Controllers[Supported controllers]
-* link:ReaLearn-Presets[Available presets]
-* link:https://docs.helgoboss.org/realearn[Reference] (in-depth technical reference of ReaLearn, not part of the Wiki, maintained by the developer)
+* link:ReaLearn-FAQ[FAQ]
+* link:https://docs.helgoboss.org/realearn[Reference] (in-depth reference of ReaLearn, not part of the Wiki, maintained by the developer)
