@@ -66,7 +66,7 @@ If you like the preset, you can save it as your own.
 
 == List of control standards
 
-* link:Mackie-Control[]
+* link:Mackie-Control[Mackie Control]
 
 [#presets-for-specific-controllers]
 == List of controllers
@@ -86,34 +86,65 @@ TIP: The philosophy of most official _controller_ presets is to model the contro
 Depending on the type of controller, the virtual control elements are sometimes numeric, sometimes named and sometimes both.
 Some controller presets offer a controller layout (and thus can be instantly used with the _Projection_ feature), others not (yet).
 
-* link:Akai-APC-Key-25-Mk1[]
-* link:Akai-APC-Key-25-Mk2[]
-* link:Akai-MPD-218[]
-* link:Arturia-KeyLab-Mk2[]
-* link:Arturia-MiniLab-Mk2[]
-* link:Behringer-BCF2000[]
-* link:Behringer-FCB1010[]
-* link:Behringer-MOTÖR[]
-* link:Behringer-X32[]
-* link:Behringer-XR18[]
-* link:Behringer-X-Touch-Compact[]
-* link:Behringer-X-Touch-Mini[]
-* link:Behringer-X-Touch-One[]
-* link:DJ-TechTools-Midi-Fighter-Twister[]
-* link:Evolution-UC-33[]
-* link:Hexler-TouchOSC-Mk1[]
-* link:Hexler-TouchOSC-Mk2[]
-* link:iCON-Platform-M+[]
-* link:iCON-Platform-X+[]
-* link:Korg-nanoKONTROL2[]
-* link:Korg-padKONTROL[]
-* link:Nektar-Panorama-P6[]
-* link:Novation-Launch-Control-XL-Mk2[]
-* link:Novation-Launchpad-Pro[]
-* link:Novation-SL-Mk3[]
-* link:Nord-Stage-3[]
-* link:OSC-PILOT[]
-* link:PreSonus-FaderPort-Classic[]
-* link:PreSonus-FaderPort-8[]
-* link:RME-ARC-USB[]
-* link:Softube-Console-1-Mk2[]
+* link:Akai-APC-Key-25-Mk1[Akai APC Key 25 Mk1]
+* link:Akai-APC-Key-25-Mk2[Akai APC Key 25 Mk2]
+* link:Akai-MPD-218[Akai MPD 218]
+* link:Arturia-KeyLab-Mk2[Arturia KeyLab Mk2]
+* link:Arturia-MiniLab-Mk2[Arturia MiniLab Mk2]
+* link:Behringer-BCF2000[Behringer BCF2000]
+* link:Behringer-FCB1010[Behringer FCB1010]
+* link:Behringer-MOTÖR[Behringer MOTÖR]
+* link:Behringer-X32[Behringer X32]
+* link:Behringer-XR18[Behringer XR18]
+* link:Behringer-X-Touch-Compact[Behringer X Touch Compact]
+* link:Behringer-X-Touch-Mini[Behringer X Touch Mini]
+* link:Behringer-X-Touch-One[Behringer X Touch One]
+* link:DJ-TechTools-Midi-Fighter-Twister[DJ TechTools Midi Fighter Twister]
+* link:Evolution-UC-33[Evolution UC 33]
+* link:Hexler-TouchOSC-Mk1[Hexler TouchOSC Mk1]
+* link:Hexler-TouchOSC-Mk2[Hexler TouchOSC Mk2]
+* link:iCON-Platform-M+[iCON Platform M+]
+* link:iCON-Platform-X+[iCON Platform X+]
+* link:Korg-nanoKONTROL2[Korg nanoKONTROL2]
+* link:Korg-padKONTROL[Korg padKONTROL]
+* link:Nektar-Panorama-P6[Nektar Panorama P6]
+* link:Novation-Launch-Control-XL-Mk2[Novation Launch Control XL Mk2]
+* link:Novation-Launchpad-Pro[Novation Launchpad Pro]
+* link:Novation-SL-Mk3[Novation SL Mk3]
+* link:Nord-Stage-3[Nord Stage 3]
+* link:OSC-PILOT[OSC PILOT]
+* link:PreSonus-FaderPort-Classic[PreSonus FaderPort Classic]
+* link:PreSonus-FaderPort-8[PreSonus FaderPort 8]
+* link:RME-ARC-USB[RME ARC USB]
+* link:Softube-Console-1-Mk2[Softube Console 1 Mk2]
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
