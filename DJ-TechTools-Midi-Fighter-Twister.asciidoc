@@ -30,6 +30,8 @@ The ON COLOR doesn't matter as it can be controlled by ReaLearn.
 
 Side key functions:: In order to make all side keys available in ReaLearn, make sure to set all Side Key Functions (in Global Settings pane) to "CC Hold" and disable "Bank Side Buttons".
 
+I suggest doing those settings manually, but if you don't have much time, here's an MFS file: link:dj-techtools-midi-fighter-twister/midi-fighter-twister-helgoboss.mfs[midi-fighter-twister-helgoboss.mfs]
+
 == Presets
 
 Use one of the following factory controller presets:
