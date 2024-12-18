@@ -1,0 +1,4 @@
+*Support:* Factory preset
+
+This controller works with ReaLearn out of the box, including feedback.
+It doesn't have encoders though, so the full potential of ReaLearn can't be used.

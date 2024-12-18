@@ -1,0 +1,3 @@
+*Support:* Factory preset
+
+This controller works with ReaLearn out of the box, including feedback.

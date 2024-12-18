@@ -147,29 +147,6 @@ TIP: The philosophy of most official _controller_ presets is to model the contro
 Depending on the type of controller, the virtual control elements are sometimes numeric, sometimes named and sometimes both.
 Some controller presets offer a controller layout (and thus can be instantly used with the _Projection_ feature), others not (yet).
 
-=== Akai APC Key 25 MkI
-
-This controller works with ReaLearn out of the box, including feedback.
-It doesn't have encoders though, so the full potential of ReaLearn can't be used.
-
-[discrete]
-==== Presets
-
-* *Akai APC Key 25*
-
-=== Akai APC Key 25 Mk2
-
-This controller works with ReaLearn out of the box, including feedback.
-
-[discrete]
-==== Presets
-
-* *Akai APC Key 25 mk2*
-
-=== Akai MPD 218
-
-There's an link:https://github.com/helgoboss/helgobox/tree/master/resources/controller-presets/unofficial/akai-mpd-218[unofficial preset].
-
 === Arturia KeyLab MkII
 
 Instructions and preset for this device have been contributed by dissofiddle.
