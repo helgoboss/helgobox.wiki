@@ -1,0 +1,20 @@
+Support:: Built-in
+
+== Introduction
+
+Works!
+
+This one provides many modes.
+The most important ones are:
+
+MC modes:: The MC modes cover all buttons and work great with the "Mackie Control Universal" preset.
+A potential downside is that the device itself controls the "Master" button, so you can't use that button in ReaLearn to customize its logic.
+MC Std::: You should use this if you have a firmware < 1.10 installed.
+MC user::: You should use this if you have firmware 1.10 installed.
+MidiRel:: This has the advantage of having a freely assignable "Master" button.
+The downside is that the fader resolution is only 7 bit!
+Moreover, I've not yet created a controller preset for the MIDI mode.
+
+== Presets
+
+Use the factory preset *Mackie Control Universal*!

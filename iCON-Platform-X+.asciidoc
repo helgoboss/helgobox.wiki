@@ -1,0 +1,6 @@
+Support:: Built-in
+
+== Introduction
+
+Works just like link:iCON-Platform-M+[].
+Can be used stand-alone or as extender.

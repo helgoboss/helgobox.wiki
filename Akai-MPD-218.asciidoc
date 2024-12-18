@@ -1,8 +1,9 @@
 Support:: Contributed
+Contributed by:: Thomas
 
-== Instructions
+== Presets
 
-Import the following text:
+Import the following text into the controller compartment:
 
 [source,json]
 ----

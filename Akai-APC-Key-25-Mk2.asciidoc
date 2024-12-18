@@ -1,3 +1,9 @@
-*Support:* Factory preset
+Support:: Built-in
+
+== Introduction
 
 This controller works with ReaLearn out of the box, including feedback.
+
+== Presets
+
+Use the corresponding factory controller preset!

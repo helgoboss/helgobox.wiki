@@ -1,0 +1,18 @@
+Support:: Contributed
+Contributed by:: ketstert
+
+See https://forum.cockos.com/showthread.php?t=259932[this REAPER forum thread] for further explanations.
+
+Controller presets::
+* link:korg-nanokontrol2/controller/korg-nanokontrol2.json[korg-nanokontrol2.json]
+* link:korg-nanokontrol2/controller/korg-nanokontrol2-fx.json[korg-nanokontrol2-fx.json]
+
+Main presets::
+* link:korg-nanokontrol2/main/fx-general.json[fx-general.json]
+* link:korg-nanokontrol2/main/nanokontrol2map.json[nanokontrol2map.json]
+* link:korg-nanokontrol2/main/reacompmap.json[reacompmap.json]
+* link:korg-nanokontrol2/main/reaeqmap.json[reaeqmap.json]
+* link:korg-nanokontrol2/main/realimitmap.json[realimitmap.json]
+
+Misc::
+* link:korg-nanokontrol2/NanoKontrol2_AllToggle.nktrl2_data[NanoKontrol2_AllToggle.nktrl2_data]

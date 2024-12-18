@@ -1,0 +1,10 @@
+Support:: Built-in
+
+== Introduction
+
+This controller works well with ReaLearn, including feedback and LED color selection.
+There's a multitude of very Launchpad-specific features which are not directly supported though.
+
+== Presets
+
+Use the corresponding factory controller preset!
