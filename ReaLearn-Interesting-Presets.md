@@ -11,7 +11,7 @@ This preset exposes each note on a MIDI keyboard as a numbered virtual control e
 You can use this preset whenever you want to map MIDI keyboard notes to targets of your choice.
 
 [source,lua]
----
+----
 local mappings = {}
 
 local note_names = {
@@ -52,4 +52,4 @@ return {
         mappings = mappings,
     },
 }
----
+----
