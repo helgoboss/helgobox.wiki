@@ -13,5 +13,6 @@ This Wiki serves as a complementary resource, intended to host:
 
 * link:ReaLearn-Tutorials[Tutorials]
 * link:ReaLearn-Controllers[Supported controllers]
+* link:ReaLearn-Interesting-Presets[Interesting presets]
 * link:ReaLearn-FAQ[FAQ]
 * link:https://docs.helgoboss.org/realearn[Reference] (in-depth reference of ReaLearn, not part of the Wiki, maintained by the developer)
