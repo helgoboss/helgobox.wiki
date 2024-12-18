@@ -2,7 +2,7 @@ link:Home[Helgobox]::
 * link:https://docs.helgoboss.org/helgobox[Reference]
 * link:Internals[]
 
-link:ReaLearn-Home[Realearn]::
+link:ReaLearn-Home[ReaLearn]::
 * link:ReaLearn-Tutorials[Tutorials]
 * link:ReaLearn-Controllers[Controllers]
 * link:ReaLearn-Presets[Presets]
