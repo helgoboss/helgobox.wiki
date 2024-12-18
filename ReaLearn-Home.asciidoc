@@ -12,7 +12,7 @@ This Wiki serves as a complementary resource, intended to host:
 == Navigation
 
 * link:ReaLearn-Tutorials[Tutorials]
-* link:ReaLearn-Controllers[Supported controllers]
+* link:ReaLearn-Controllers[Controllers]
 * link:ReaLearn-Presets[Presets]
 * link:ReaLearn-FAQ[FAQ]
 * link:https://docs.helgoboss.org/realearn[Reference] (in-depth reference of ReaLearn, not part of the Wiki, maintained by the developer)
