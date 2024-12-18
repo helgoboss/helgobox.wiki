@@ -1,5 +1,6 @@
 link:Home[Helgobox]::
 * link:https://docs.helgoboss.org/helgobox[Reference]
+* link:Internals[]
 
 link:ReaLearn-Home[Realearn]::
 * link:ReaLearn-Tutorials[Tutorials]
