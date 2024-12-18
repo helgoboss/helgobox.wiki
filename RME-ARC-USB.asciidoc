@@ -3,8 +3,6 @@
 
 Support:: Contributed
 
-== Introduction
-
 == Presets
 
 === Controller preset
