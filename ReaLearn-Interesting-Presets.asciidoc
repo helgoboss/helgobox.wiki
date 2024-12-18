@@ -1,4 +1,5 @@
 :toc:
+:experimental:
 
 This page shows some ReaLearn main and controller presets that are not related to particular controllers. Feel free to add your own!
 
@@ -110,6 +111,15 @@ return {
     },
 }
 ----
+
+== Main presets for DAW control
+
+=== DAW control
+
+This preset emulates the typical "Mackie Control"-style DAW control. Not completely, but a large part. It is compatible with any controller preset that provides the DAW scheme. It is a perpetual work in progress and will be improved over time.
+
+This preset is a built-in factory preset. You can easily use it by selecting menu:Main preset[Generic > DAW control].
+
 
 == Main presets for live playing
 
