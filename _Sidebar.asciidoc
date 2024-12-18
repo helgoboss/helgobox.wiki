@@ -4,7 +4,7 @@ link:Home[Helgobox]::
 
 link:ReaLearn-Home[Realearn]::
 * link:ReaLearn-Tutorials[Tutorials]
-* link:ReaLearn-Controllers[Supported controllers]
+* link:ReaLearn-Controllers[Controllers]
 * link:ReaLearn-Presets[Presets]
 * link:https://docs.helgoboss.org/realearn[Reference]
 
