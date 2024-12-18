@@ -1,4 +1,6 @@
-= How to contribute to the Helgobox Wiki
+:toc:
+
+Here you can learn how to contribute to the Helgobox Wiki.
 
 == I want to add a new ReaLearn tutorial
 
