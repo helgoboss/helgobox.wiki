@@ -102,6 +102,7 @@ Some controller presets offer a controller layout (and thus can be instantly use
 * link:Behringer-X-Touch-One[Behringer X Touch One]
 * link:DJ-TechTools-Midi-Fighter-Twister[DJ TechTools Midi Fighter Twister]
 * link:Evolution-UC-33[Evolution UC 33]
+* link:Faderfox-EC4[Faderfox EC4]
 * link:Hexler-TouchOSC-Mk1[Hexler TouchOSC Mk1]
 * link:Hexler-TouchOSC-Mk2[Hexler TouchOSC Mk2]
 * link:iCON-Platform-M+[iCON Platform M+]
