@@ -6,7 +6,7 @@ Support:: Unofficial
 
 There's no built-in support for programming the display of the EC4. But you can add support for it manually by using ReaLearn's https://docs.helgoboss.org/realearn/sources/midi/midi-script.html[MIDI script source].
 
-If you are in a hurry and want a working "Hello World!" printed onto the display right away, just copy below <<quick-start>> to the clipboard and import it into ReaLearn via btn:[Import from clipboard]. Don't forget to choose the Faderfox EC4 as output device!
+If you are in a hurry and want something printed onto the display right away, just copy below <<quick-start>> to the clipboard and import it into ReaLearn via btn:[Import from clipboard]. Don't forget to choose the Faderfox EC4 as output device! You should see "Hello world!" written on the display. Then edit the mapping and enter arbitrary text in the Glue section. If you want the text to be dynamic, read more about link:https://docs.helgoboss.org/realearn/further-concepts/glue.html#text-feedback[Text feedback], which is a general device-agnostic concept in ReaLearn (programming **which** text to display is not specific to the EC4 ... it works the same no matter which device you use).
 
 [[quick-start]]
 .Quick start - Main compartment preset code
