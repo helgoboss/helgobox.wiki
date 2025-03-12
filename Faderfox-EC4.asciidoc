@@ -6,6 +6,8 @@ Support:: Unofficial
 
 There's no built-in support for programming the display of the EC4. But you can add support for it manually by using ReaLearn's https://docs.helgoboss.org/realearn/sources/midi/midi-script.html[MIDI script source].
 
+
+
 WARNING: This is advanced territory!
 
 === 1. Add reusable EC4 display functions
@@ -14,6 +16,9 @@ At first, we are going to add some reusable Lua functions to the current compart
 
 Choose menu:Menu[Edit compartment-wide Lua code] and enter the following code:
 
+.See compartment-wide Lua code
+[%collapsible]
+====
 [source,lua]
 ----
 local module = {}
@@ -89,19 +94,16 @@ module.ec4.default_device_id = 0x0B
 
 return module
 ----
+====
 
 === 2. Use the functions in your mappings
 
 Below is a single example mapping which leverages the functions that we added in the previous step.
-You can import this mapping by copying the code below, adding a mapping in ReaLearn, right-clicking it and choosing menu:Advanced[Paste from Lua (replace)].
+You can import this mapping by copying the code below, adding a mapping row in ReaLearn, right-clicking the mapping row and choosing menu:Advanced[Paste from Lua (replace)].
 
-Have a look into the MIDI source script of that mapping! The code there uses the functions `write_total_display` and `show_total_display` (passing `true`) to print the text "Hello World!" to the first line of the display. You can also use `write_ctrl_display` and `show_total_display` (passing `false`) to target displays of single controls. Both functions `write_total_display` and `write_ctrl_display` expect 4 parameters:
-
-. `device_id`: The device ID
-. `pos`: Start position in characters (from the upper-left)
-. `len`: Length of the text that you want to write, in characters
-. `text`: The actual text. You probably want to pass `y` here, which makes the text dynamic.
-
+.See example mapping code
+[%collapsible]
+====
 [source,lua]
 ----
 {
@@ -136,3 +138,11 @@ return {
     },
 }
 ----
+====
+
+Have a look into the MIDI source script of that mapping! The code there uses the functions `write_total_display` and `show_total_display` (passing `true`) to print the text "Hello World!" to the first line of the display. You can also use `write_ctrl_display` and `show_total_display` (passing `false`) to target displays of single controls. Both functions `write_total_display` and `write_ctrl_display` expect 4 parameters:
+
+. `device_id`: The device ID
+. `pos`: Start position in characters (from the upper-left)
+. `len`: Length of the text that you want to write, in characters
+. `text`: The actual text. You probably want to pass `y` here, which makes the text dynamic.
