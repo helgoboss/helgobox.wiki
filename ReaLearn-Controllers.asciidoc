@@ -91,6 +91,7 @@ Some controller presets offer a controller layout (and thus can be instantly use
 * link:Akai-MPD-218[Akai MPD 218]
 * link:Arturia-KeyLab-Mk2[Arturia KeyLab Mk2]
 * link:Arturia-MiniLab-Mk2[Arturia MiniLab Mk2]
+* link:Arturia-MiniLab-Mk3[Arturia MiniLab Mk3]
 * link:ASM-Hydrasynth[ASM Hydrasynth]
 * link:Behringer-BCF2000[Behringer BCF2000]
 * link:Behringer-FCB1010[Behringer FCB1010]
