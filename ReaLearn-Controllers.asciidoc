@@ -4,10 +4,6 @@
 :sectnumlevels: 2
 :experimental:
 
-== List of control standards
-
-* link:Mackie-Control[Mackie Control]
-
 [#presets-for-specific-controllers]
 == List of controllers
 
@@ -18,9 +14,6 @@ The purpose of this section is to write about experiences with specific controll
 There's a broad variety of general-purpose MIDI controllers out there and there will be even more in the future.
 Of course, I don't have the resources to test them all, there are way too many.
 That's why this section very much depends on your contribution!
-
-Disclaimer: The information in this document is given to the best of my knowledge.
-It could be wrong or outdated.
 
 TIP: The philosophy of most official _controller_ presets is to model the controller as faithfully as possible by providing a 1:1 mapping of real control elements to virtual control elements.
 Depending on the type of controller, the virtual control elements are sometimes numeric, sometimes named and sometimes both.
@@ -62,6 +55,10 @@ Some controller presets offer a controller layout (and thus can be instantly use
 * link:Softube-Console-1-Mk2[Softube Console 1 Mk2]
 
 
+
+== List of control standards
+
+* link:Mackie-Control[Mackie Control]
 
 
 
