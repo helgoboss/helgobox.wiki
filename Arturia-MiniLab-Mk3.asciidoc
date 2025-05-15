@@ -1,5 +1,6 @@
 Support:: Contributed
 Contributed by:: Jonas Diemer
+Discussion:: https://github.com/helgoboss/helgobox/pull/792
 
 == Introduction
 
