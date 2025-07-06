@@ -19,7 +19,7 @@ The general idea is to register an audio hook (that REAPER then calls on each au
 
 - Use `Audio_RegHardwareHook(true, my_audio_hook)` to let REAPER know about your hook
 - As soon as you have registered it, REAPER should call your hook callback function very frequently.
-- REAPER will call it twice for each audio cycle: One time at the beginning of the audio cycle (`isPost == false`) and one time at the end of it (`isPost == true`).
+- REAPER will call it twice for each audio cycle: One time at the beginning of the audio cycle (`isPost == false`) and one time at the end of it (`isPost == true`). For details see link:REAPER-Internals[REAPER Internals].
 - You probably want to capture the MIDI events **before** they reach the REAPER tracks. That means you should execute the following logic only if `isPost == false`.
 
 === 3. In callback: Get reference to MIDI input device
