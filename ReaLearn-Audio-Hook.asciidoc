@@ -30,5 +30,5 @@ The general idea is to register an audio hook (that REAPER then calls on each au
 
 === 4. In callback: Read buffer of MIDI input device
 
-- Now call link:https://github.com/justinfrankel/reaper-sdk/blob/6b0ba24e22470008a436c323ed12e151733775f5/sdk/reaper_plugin.h#L1408[midi_Input->GetReadBuf]. This gives you a reference to all MIDI events that arrived since the last audio cycle link:https://github.com/justinfrankel/reaper-sdk/blob/6b0ba24e22470008a436c323ed12e151733775f5/sdk/reaper_plugin.h#L405[MIDI_eventlist].
+- Now call link:https://github.com/justinfrankel/reaper-sdk/blob/6b0ba24e22470008a436c323ed12e151733775f5/sdk/reaper_plugin.h#L1408[midi_Input->GetReadBuf]. This gives you a reference to all MIDI events that arrived since the last audio cycle as link:https://github.com/justinfrankel/reaper-sdk/blob/6b0ba24e22470008a436c323ed12e151733775f5/sdk/reaper_plugin.h#L405[MIDI_eventlist].
 - This buffer is mutable! That means you can filter or transform MIDI messages before they reach the tracks. ReaLearn uses this for its link:https://www.youtube.com/watch?v=WJiwmlJSsi8[Global MIDI Transformation] feature.
