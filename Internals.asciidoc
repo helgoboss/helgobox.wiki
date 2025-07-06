@@ -1,3 +1,4 @@
 This part of the Wiki is not about user-facing documentation, but about the internals of Helgobox.
 
 * link:REAPER-Internals[REAPER Internals]
+* link:ReaLearn-Audio-Hook[ReaLearn Audio Hook]
