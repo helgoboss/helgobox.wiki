@@ -1,7 +1,7 @@
 Support:: Contributed
-Contributed by:: Bassman
+== Contributed by:: Bassman
 
-== Presets
+=== Presets
 
 Import the following text:
 
@@ -749,5 +749,162 @@ Import the following text:
             },
         },
     },
+}
+----
+
+== Contributed by:: Matej Golian
+
+=== Presets
+
+Create a new lua file with the code below and place it inside your controller preset directory:
+
+[source,lua]
+----
+--- name: Launch Control XL MK2
+--- realearn_version: 2.18.1
+--- device_manufacturer: Novation
+--- device_name: Launch Control XL MK2
+
+local pot_row_1_ccs = {13, 14, 15, 16, 17, 18, 19, 20}
+local pot_row_2_ccs = {29, 30, 31, 32, 33, 34, 35, 36}
+local pot_row_3_ccs = {49, 50, 51, 52, 53, 54, 55, 56}
+local fader_row_ccs = {77, 78, 79, 80, 81, 82, 83, 84}
+local button_row_1_notes = {41, 42, 43, 44, 57, 58, 59, 60}
+local button_row_2_notes = {73, 74, 75, 76, 89, 90, 91, 92}
+local navigation_button_ccs = {104, 105, 106, 107}
+local navigation_button_labels = {"\u{25b2}", "\u{25bc}", "\u{25c0}", "\u{25b6}"}
+local mode_button_notes = {105, 106, 107, 108}
+local mode_button_labels = {"Device", "Mute", "Solo", "Record Arm"}
+
+function table_concat(t1, ...)
+	for _, t2 in ipairs({...}) do
+		for _, v in ipairs(t2) do
+			table.insert(t1, v)
+		end
+	end
+	return t1
+end
+
+local all_pot_ccs = table_concat(pot_row_1_ccs, pot_row_2_ccs, pot_row_3_ccs)
+local all_button_notes = table_concat(button_row_1_notes, button_row_2_notes)
+local multi_id = -1
+local button_id = -1
+
+local mappings = {
+}
+
+for nr = 1, #all_pot_ccs do
+	multi_id = multi_id + 1
+	local control_mapping = {
+		id = "Pot" .. nr,
+		name = "Pot " .. nr,
+		source = {
+			kind = "MidiControlChangeValue",
+			controller_number = all_pot_ccs[nr],
+			fourteen_bit = false,
+		},
+		glue = {
+			step_size_interval = {0.01, 0.05},
+			step_factor_interval = {1, 5},
+		},
+		target = {
+			kind = "Virtual",
+			id = multi_id,
+		},
+	}
+	table.insert(mappings, control_mapping)
+end
+
+for nr = 1, #fader_row_ccs do
+	multi_id = multi_id + 1
+	local control_mapping = {
+		id = "Fader" .. nr,
+		name = "Fader " .. nr,
+		source = {
+			kind = "MidiControlChangeValue",
+			controller_number = fader_row_ccs[nr],
+			fourteen_bit = false,
+		},
+		glue = {
+			step_size_interval = {0.01, 0.05},
+			step_factor_interval = {1, 5},
+		},
+		target = {
+			kind = "Virtual",
+			id = multi_id,
+		},
+	}
+	table.insert(mappings, control_mapping)
+end
+
+for nr = 1, #all_button_notes do
+	button_id = button_id + 1
+	local control_mapping = {
+		id = "Button" .. nr,
+		name = "Button " .. nr,
+		source = {
+			kind = "MidiNoteVelocity",
+			key_number = all_button_notes[nr],
+		},
+		glue = {
+			step_size_interval = {0.01, 0.05},
+			step_factor_interval = {1, 5},
+		},
+		target = {
+			kind = "Virtual",
+			id = button_id,
+			character = "Button",
+		},
+	}
+	table.insert(mappings, control_mapping)
+end
+
+for nr = 1, #navigation_button_ccs do
+	button_id = button_id + 1
+	local control_mapping = {
+		id = "Button" .. button_id + 1,
+		name = navigation_button_labels[nr],
+		source = {
+			kind = "MidiControlChangeValue",
+			controller_number = navigation_button_ccs[nr],
+			fourteen_bit = false,
+		},
+		glue = {
+			step_size_interval = {0.01, 0.05},
+			step_factor_interval = {1, 5},
+		},
+		target = {
+			kind = "Virtual",
+			id = button_id,
+			character = "Button",
+		},
+	}
+	table.insert(mappings, control_mapping)
+end
+
+for nr = 1, #mode_button_notes do
+	button_id = button_id + 1
+	local control_mapping = {
+		id = "Button" .. button_id + 1,
+		name = mode_button_labels[nr],
+		source = {
+			kind = "MidiNoteVelocity",
+			key_number = mode_button_notes[nr],
+		},
+		glue = {
+			step_size_interval = {0.01, 0.05},
+			step_factor_interval = {1, 5},
+		},
+		target = {
+			kind = "Virtual",
+			id = button_id,
+			character = "Button",
+		},
+	}
+	table.insert(mappings, control_mapping)
+end
+
+return {
+	mappings = mappings,
 }
 ----
